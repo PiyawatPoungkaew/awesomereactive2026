@@ -5,6 +5,9 @@ export default function Index() {
   return (
     <ScrollView style={{ flex: 1 }}>
       <View style={styles.container}>
+        <Link href="/health" style={styles.link}>
+          <Text style={styles.linkText}>Health</Text>
+        </Link>
         <Text>Flexbox Exercises</Text>
         <Link href="/flexbox/ex01" style={styles.link}>
           <Text style={styles.linkText}>Ex01</Text>
